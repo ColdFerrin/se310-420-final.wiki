@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="DroneStorageInterface" version="4">
+  <OBJECT>
+    <ID name="DroneStorageInterface" mc="Standard.Interface" uid="1ea74e70-b7f1-4dcf-9a1e-918d8058ae2c"/>
+    <PID name="ElaseticSearch Repository" mc="Standard.Class" uid="60c5b0ce-b91f-487b-a27f-2b18383584bd"/>
+    <ATTRIBUTES>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">true</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[DroneStorageInterface]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

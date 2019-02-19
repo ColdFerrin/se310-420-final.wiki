@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="ICARUS_SE310_420" version="4">
+  <OBJECT>
+    <ID name="ICARUS_SE310_420" mc="Standard.Project" uid="44b95168-1595-4567-a038-ffd8d54eac1c"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[ICARUS_SE310_420]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="icarus_se310_420" mc="Standard.Package" uid="c05774be-f1eb-49c3-aa20-933c8a2db8e1"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="ICARUS_SE310_420" mc="Infrastructure.DiagramSet" uid="99f96331-5e1f-46a8-9646-08439c8bf9db"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
