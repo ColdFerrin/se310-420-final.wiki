@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Search Sequence Diagram" version="4">
+  <OBJECT>
+    <ID name="Search Sequence Diagram" mc="Standard.SequenceDiagram" uid="577e5fbd-0f0a-4dc8-a61d-52b5a85a9460"/>
+    <PID name="Search" mc="Standard.Interaction" uid="af9ceb28-5782-44b6-8c7e-88420226133c"/>
+    <ATTRIBUTES>
+      <ATT name="UiDataVersion">30</ATT>
+      <ATT name="UiData"><![CDATA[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]]></ATT>
+      <ATT name="Name"><![CDATA[Search Sequence Diagram]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Represented">
+        <REFOBJ>
+          <ID name="r" mc="Standard.Lifeline" uid="525258fe-621a-4c85-93e4-4d88c768c244"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="r1" mc="Standard.Lifeline" uid="49e8be7a-94c3-4046-9790-ac63e46ace81"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="r2" mc="Standard.Lifeline" uid="a06effdd-0f6f-4c09-916d-1f97640e1b45"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="create" mc="Standard.Message" uid="1649f196-a3ff-4511-8028-30826d4abda3"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="001baaa8-6a38-4644-8012-7c73ceeb3a1c"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="4d54dde7-3839-4a80-b8c9-66f8035d4772"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionSpecification" uid="1eac1e4d-1488-4cf0-becc-48f08281f110"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="c7c6c904-9a4b-40db-95d0-00caecf0e6fa"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.Message" uid="a9515364-2b95-46f9-9f6b-954974a48bef"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="f2dd968e-42f0-4a4f-80bd-50c0e30dc658"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="b9c717f6-9643-4e5d-8406-26ccef4eb768"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.Message" uid="d2aa1bd1-ecea-4fc9-b202-6c3ce0874e79"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="e54bca28-0238-474e-b156-aa8be2656126"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="b2a6a39b-ff59-43d3-9d7d-f97b2de34f91"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionSpecification" uid="e1ea2d6c-51e7-423b-86d7-2c788585ba8b"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="5603a9ab-ec4e-43fd-a270-c24845e63262"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.Message" uid="38e49e7e-0406-4dd7-857a-40a45825e00d"/>
+        </REFOBJ>
+        <REFOBJ>
+          <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="1141926f-05fc-43ba-a612-9d15ac2b69d9"/>
+        </REFOBJ>
+      </LINK>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="656a6313-389c-4c08-bdcb-c8d6c7bf84ed"/>
+          <ATTRIBUTES>
+            <ATT name="Content"></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

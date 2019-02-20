@@ -14,7 +14,9 @@
     </ATTRIBUTES>
     <DEPENDENCIES>
       <COMP relation="OwnedBehavior">
-        <COMPID name="Interaction" mc="Standard.Interaction" uid="2bf8d179-f045-4068-a82a-03dff6763143"/>
+        <COMPID name="Input" mc="Standard.Interaction" uid="2bf8d179-f045-4068-a82a-03dff6763143"/>
+        <COMPID name="Search" mc="Standard.Interaction" uid="af9ceb28-5782-44b6-8c7e-88420226133c"/>
+        <COMPID name="Interaction" mc="Standard.Interaction" uid="89db85e6-f33f-4cc6-904d-1a508bde29a2"/>
       </COMP>
       <COMP relation="OwnedElement">
         <COMPID name="User" mc="Standard.Actor" uid="384f228c-85d6-4c53-8900-d0eac4c924e7"/>

@@ -1,11 +1,11 @@
 <?xml version="1.0" ?>
-<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Interaction" version="4">
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Input" version="4">
   <OBJECT>
-    <ID name="Interaction" mc="Standard.Interaction" uid="2bf8d179-f045-4068-a82a-03dff6763143"/>
+    <ID name="Input" mc="Standard.Interaction" uid="2bf8d179-f045-4068-a82a-03dff6763143"/>
     <PID name="icarus_se310_420" mc="Standard.Package" uid="c05774be-f1eb-49c3-aa20-933c8a2db8e1"/>
     <ATTRIBUTES>
       <ATT name="IsReentrant">false</ATT>
-      <ATT name="Name"><![CDATA[Interaction]]></ATT>
+      <ATT name="Name"><![CDATA[Input]]></ATT>
       <ATT name="status">1970354901745664</ATT>
     </ATTRIBUTES>
     <DEPENDENCIES>
@@ -765,7 +765,7 @@
         </OBJECT>
       </COMP>
       <COMP relation="Product">
-        <COMPID name="Interaction Sequence diagram" mc="Standard.SequenceDiagram" uid="159d7c1d-3fb7-497c-9489-5a2763981ed2"/>
+        <COMPID name="Input sequence diagram" mc="Standard.SequenceDiagram" uid="159d7c1d-3fb7-497c-9489-5a2763981ed2"/>
       </COMP>
     </DEPENDENCIES>
   </OBJECT>
