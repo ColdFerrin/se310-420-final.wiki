@@ -13,6 +13,9 @@
       <ATT name="status">1970354901745664</ATT>
     </ATTRIBUTES>
     <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="Interaction" mc="Standard.Interaction" uid="2bf8d179-f045-4068-a82a-03dff6763143"/>
+      </COMP>
       <COMP relation="OwnedElement">
         <COMPID name="User" mc="Standard.Actor" uid="384f228c-85d6-4c53-8900-d0eac4c924e7"/>
         <COMPID name="Operator" mc="Standard.Actor" uid="64f6cd5d-5e9d-4c20-bf15-cc1570878a94"/>
@@ -33,12 +36,14 @@
         <COMPID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
         <COMPID name="Search Controller" mc="Standard.Class" uid="a1de1b2c-8326-49b8-9627-7616989d7ccd"/>
         <COMPID name="BNPIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
-        <COMPID name="ElaseticSearch Repository" mc="Standard.Class" uid="60c5b0ce-b91f-487b-a27f-2b18383584bd"/>
+        <COMPID name="DroneStorageService" mc="Standard.Class" uid="60c5b0ce-b91f-487b-a27f-2b18383584bd"/>
         <COMPID name="Classification Controller" mc="Standard.Class" uid="cb4c3f30-0e5f-4721-ab2e-80dd28d4baf1"/>
         <COMPID name="Remote Node" mc="Standard.Actor" uid="eb3c669b-312b-47b6-9c71-716713a3f742"/>
-        <COMPID name="DroneStorageInterface" mc="Standard.Class" uid="d4dc591a-6c94-4ff0-a987-7e8f01ca1e47"/>
         <COMPID name="DroneInfo" mc="Standard.Class" uid="5c1d5cf2-b7f1-4d7f-ac83-7d24e7d18936"/>
         <COMPID name="Optional" mc="Standard.Class" uid="9348a9ce-ef74-4cac-9007-023038fe90f3"/>
+        <COMPID name="Iterable" mc="Standard.Class" uid="45a9e4c8-5feb-4097-a8a9-3c55917eb5ad"/>
+        <COMPID name="DroneStorageInterface" mc="Standard.Interface" uid="db0ab6c3-722c-49ae-92ef-dabb94436837"/>
+        <COMPID name="ResponseEntity" mc="Standard.Class" uid="c7e8eb23-05d2-47c2-bfe4-c8556ef9566f"/>
       </COMP>
       <COMP relation="Product">
         <COMPID name="icarus_se310_420 Use Case diagram" mc="Standard.UseCaseDiagram" uid="41eaf27a-35b8-4cd9-923e-e1bc1f9c211a"/>
