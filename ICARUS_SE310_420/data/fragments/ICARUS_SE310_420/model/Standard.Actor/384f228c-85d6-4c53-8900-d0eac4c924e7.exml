@@ -137,7 +137,7 @@
           </DEPENDENCIES>
         </OBJECT>
         <OBJECT>
-          <ID name="" mc="Standard.AssociationEnd" uid="3c6a02d6-0cbc-4227-b63a-537f024ba02d"/>
+          <ID name="" mc="Standard.AssociationEnd" uid="eadb2b07-b104-44df-8fa1-a51f7b6d5f1a"/>
           <ATTRIBUTES>
             <ATT name="Aggregation">KindIsAssociation</ATT>
             <ATT name="IsChangeable">true</ATT>
@@ -155,11 +155,11 @@
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Target">
-              <ID name="Correct Mistake" mc="Standard.UseCase" uid="64903c13-a14f-476c-a29c-0a8efa32d3a9"/>
+              <ID name="Update Identification" mc="Standard.UseCase" uid="3f40cc41-4148-433d-90ea-be6b29c25560"/>
             </LINK>
             <COMP relation="Opposite">
               <OBJECT>
-                <ID name="" mc="Standard.AssociationEnd" uid="74fbcb70-d7b8-453c-9629-ed8909d1f081"/>
+                <ID name="" mc="Standard.AssociationEnd" uid="d403a548-f6e6-4fcc-83b7-3257910916b1"/>
                 <ATTRIBUTES>
                   <ATT name="Aggregation">KindIsAssociation</ATT>
                   <ATT name="IsChangeable">true</ATT>
@@ -177,11 +177,11 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <COMP relation="Opposite">
-                    <COMPID name="" mc="Standard.AssociationEnd" uid="3c6a02d6-0cbc-4227-b63a-537f024ba02d"/>
+                    <COMPID name="" mc="Standard.AssociationEnd" uid="eadb2b07-b104-44df-8fa1-a51f7b6d5f1a"/>
                   </COMP>
                   <COMP relation="Association">
                     <OBJECT>
-                      <ID name="" mc="Standard.Association" uid="28256bbd-799a-4f11-ba03-04e2e97edde6"/>
+                      <ID name="" mc="Standard.Association" uid="779f2a97-5d9d-497a-8513-721c1c432796"/>
                       <ATTRIBUTES>
                         <ATT name="Name"></ATT>
                         <ATT name="status">1970354901745664</ATT>
@@ -193,7 +193,7 @@
               </OBJECT>
             </COMP>
             <COMP relation="Association">
-              <COMPID name="" mc="Standard.Association" uid="28256bbd-799a-4f11-ba03-04e2e97edde6"/>
+              <COMPID name="" mc="Standard.Association" uid="779f2a97-5d9d-497a-8513-721c1c432796"/>
             </COMP>
           </DEPENDENCIES>
         </OBJECT>

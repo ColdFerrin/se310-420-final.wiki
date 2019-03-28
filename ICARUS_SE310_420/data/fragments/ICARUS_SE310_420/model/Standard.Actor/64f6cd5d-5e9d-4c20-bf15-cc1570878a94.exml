@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
-<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Operator" version="4">
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="System Control" version="4">
   <OBJECT>
-    <ID name="Operator" mc="Standard.Actor" uid="64f6cd5d-5e9d-4c20-bf15-cc1570878a94"/>
+    <ID name="System Control" mc="Standard.Actor" uid="64f6cd5d-5e9d-4c20-bf15-cc1570878a94"/>
     <PID name="icarus_se310_420" mc="Standard.Package" uid="c05774be-f1eb-49c3-aa20-933c8a2db8e1"/>
     <ATTRIBUTES>
       <ATT name="IsElementary">false</ATT>
@@ -9,7 +9,7 @@
       <ATT name="IsLeaf">false</ATT>
       <ATT name="IsRoot">false</ATT>
       <ATT name="Visibility">Public</ATT>
-      <ATT name="Name"><![CDATA[Operator]]></ATT>
+      <ATT name="Name"><![CDATA[System Control]]></ATT>
       <ATT name="status">1970354901745664</ATT>
     </ATTRIBUTES>
     <DEPENDENCIES>

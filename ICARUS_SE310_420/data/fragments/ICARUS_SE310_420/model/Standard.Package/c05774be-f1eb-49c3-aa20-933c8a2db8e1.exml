@@ -20,11 +20,10 @@
       </COMP>
       <COMP relation="OwnedElement">
         <COMPID name="User" mc="Standard.Actor" uid="384f228c-85d6-4c53-8900-d0eac4c924e7"/>
-        <COMPID name="Operator" mc="Standard.Actor" uid="64f6cd5d-5e9d-4c20-bf15-cc1570878a94"/>
+        <COMPID name="System Control" mc="Standard.Actor" uid="64f6cd5d-5e9d-4c20-bf15-cc1570878a94"/>
         <COMPID name="Admin" mc="Standard.Actor" uid="a23ce18a-b046-44ca-83bd-acf17fa2ef92"/>
         <COMPID name="Add" mc="Standard.UseCase" uid="51e74780-23e3-4ae4-ab44-4fddf71b96a3"/>
         <COMPID name="Search" mc="Standard.UseCase" uid="244dbdd5-8a3d-4580-9de9-ed990020ff6e"/>
-        <COMPID name="Correct Mistake" mc="Standard.UseCase" uid="64903c13-a14f-476c-a29c-0a8efa32d3a9"/>
         <COMPID name="Identify" mc="Standard.UseCase" uid="7567450e-b7e9-4960-8f10-03c46dc0fcfe"/>
         <COMPID name="Enable" mc="Standard.UseCase" uid="d10a4d87-eac6-4a23-bff6-14d370d89cea"/>
         <COMPID name="Disable" mc="Standard.UseCase" uid="1b8e8d2c-2a70-442d-aad7-319497628d72"/>
@@ -46,6 +45,7 @@
         <COMPID name="Iterable" mc="Standard.Class" uid="45a9e4c8-5feb-4097-a8a9-3c55917eb5ad"/>
         <COMPID name="DroneStorageInterface" mc="Standard.Interface" uid="db0ab6c3-722c-49ae-92ef-dabb94436837"/>
         <COMPID name="ResponseEntity" mc="Standard.Class" uid="c7e8eb23-05d2-47c2-bfe4-c8556ef9566f"/>
+        <COMPID name="Update Identification" mc="Standard.UseCase" uid="3f40cc41-4148-433d-90ea-be6b29c25560"/>
       </COMP>
       <COMP relation="Product">
         <COMPID name="icarus_se310_420 Use Case diagram" mc="Standard.UseCaseDiagram" uid="41eaf27a-35b8-4cd9-923e-e1bc1f9c211a"/>
