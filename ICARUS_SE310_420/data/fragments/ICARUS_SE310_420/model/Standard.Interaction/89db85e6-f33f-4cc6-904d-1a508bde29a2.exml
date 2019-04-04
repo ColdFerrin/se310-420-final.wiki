@@ -20,19 +20,24 @@
           <DEPENDENCIES>
             <COMP relation="SentMessage">
               <OBJECT>
-                <ID name="create" mc="Standard.Message" uid="0742f663-3ed5-4976-86c2-8a77bf39d37f"/>
+                <ID name="" mc="Standard.Message" uid="0742f663-3ed5-4976-86c2-8a77bf39d37f"/>
                 <ATTRIBUTES>
                   <ATT name="Argument"></ATT>
                   <ATT name="KindOfMessage">CompleteKind</ATT>
                   <ATT name="SortOfMessage">CreateMessage</ATT>
                   <ATT name="Sequence"><![CDATA[1]]></ATT>
-                  <ATT name="Name"><![CDATA[create]]></ATT>
+                  <ATT name="Name"></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <LINK relation="ReceiveEvent">
                     <REFOBJ>
                       <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="caa3a961-0e7d-4c3d-bbd2-9d055c1d2fed"/>
+                    </REFOBJ>
+                  </LINK>
+                  <LINK relation="Invoked">
+                    <REFOBJ>
+                      <ID name="InputController" mc="Standard.Operation" uid="569da608-bd3c-453c-9430-690933892d32"/>
                     </REFOBJ>
                   </LINK>
                 </DEPENDENCIES>
@@ -83,6 +88,11 @@
                   <LINK relation="ReceiveEvent">
                     <REFOBJ>
                       <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="f0279b45-286e-4fc2-9cbc-f6171d6a5bb5"/>
+                    </REFOBJ>
+                  </LINK>
+                  <LINK relation="Invoked">
+                    <REFOBJ>
+                      <ID name="updateMetadata" mc="Standard.Operation" uid="062dc548-8197-44bb-aa83-7aeb2f93aeb7"/>
                     </REFOBJ>
                   </LINK>
                 </DEPENDENCIES>
@@ -208,6 +218,11 @@
                   <LINK relation="ReceiveEvent">
                     <REFOBJ>
                       <ID name="" mc="Standard.ExecutionOccurenceSpecification" uid="408be150-befe-4b76-b230-271e0cfbff23"/>
+                    </REFOBJ>
+                  </LINK>
+                  <LINK relation="Invoked">
+                    <REFOBJ>
+                      <ID name="save" mc="Standard.Operation" uid="34988e1c-ab39-45a5-9c7e-3e67df1b3927"/>
                     </REFOBJ>
                   </LINK>
                 </DEPENDENCIES>
