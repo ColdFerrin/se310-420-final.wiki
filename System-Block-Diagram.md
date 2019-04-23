@@ -1,1 +1,1 @@
-![](https://www.draw.io/#LBlock_v2)
+[Link for the system block diagram here](https://www.draw.io/#Wb!0mpq-Fsbd02W7X5B4g7GtU5J9FBQKGpBjKBxrNZ-Cq8yPGKT-IqaS5Ftssoiskg2%2F01VJRY7Y5LO3C2X7ILIZBYLI42UOGXVOMM)
