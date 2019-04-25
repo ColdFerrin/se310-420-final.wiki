@@ -22,7 +22,7 @@
               <OBJECT>
                 <ID name="create" mc="Standard.Message" uid="72b8488f-943a-42cd-a789-627b9420ab70"/>
                 <ATTRIBUTES>
-                  <ATT name="Argument"><![CDATA[BNPIddService]]></ATT>
+                  <ATT name="Argument"><![CDATA[BNPDIddService]]></ATT>
                   <ATT name="KindOfMessage">CompleteKind</ATT>
                   <ATT name="SortOfMessage">CreateMessage</ATT>
                   <ATT name="Sequence"><![CDATA[1]]></ATT>
@@ -744,7 +744,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <LINK relation="Base">
-                    <ID name="BNPIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
+                    <ID name="BNPDIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
                   </LINK>
                 </DEPENDENCIES>
               </OBJECT>
@@ -760,7 +760,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <LINK relation="Base">
-                    <ID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
+                    <ID name="HumanReviewService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
                   </LINK>
                 </DEPENDENCIES>
               </OBJECT>

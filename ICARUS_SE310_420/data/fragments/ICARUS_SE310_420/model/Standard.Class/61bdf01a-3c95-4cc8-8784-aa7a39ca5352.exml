@@ -48,7 +48,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <LINK relation="Type">
-                    <ID name="BNPIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
+                    <ID name="BNPDIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
                   </LINK>
                 </DEPENDENCIES>
               </OBJECT>
@@ -201,7 +201,7 @@
       </COMP>
       <COMP relation="OwnedAttribute">
         <OBJECT>
-          <ID name="bnpIdService" mc="Standard.Attribute" uid="60e1e8aa-26e0-43e1-89e6-5916b360e6f3"/>
+          <ID name="bnpdIdService" mc="Standard.Attribute" uid="60e1e8aa-26e0-43e1-89e6-5916b360e6f3"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
             <ATT name="Value"></ATT>
@@ -215,12 +215,12 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"><![CDATA[bnpIdService]]></ATT>
+            <ATT name="Name"><![CDATA[bnpdIdService]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Type">
-              <ID name="BNPIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
+              <ID name="BNPDIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
@@ -301,7 +301,7 @@
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Target">
-              <ID name="BNPIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
+              <ID name="BNPDIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
             </LINK>
             <COMP relation="Opposite">
               <OBJECT>

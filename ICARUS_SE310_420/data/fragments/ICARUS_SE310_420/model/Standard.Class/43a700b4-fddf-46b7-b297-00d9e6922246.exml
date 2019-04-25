@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
-<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="BNPIdService" version="4">
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="BNPDIdService" version="4">
   <OBJECT>
-    <ID name="BNPIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
+    <ID name="BNPDIdService" mc="Standard.Class" uid="43a700b4-fddf-46b7-b297-00d9e6922246"/>
     <PID name="icarus_se310_420" mc="Standard.Package" uid="c05774be-f1eb-49c3-aa20-933c8a2db8e1"/>
     <ATTRIBUTES>
       <ATT name="IsActive">false</ATT>
@@ -11,7 +11,7 @@
       <ATT name="IsLeaf">false</ATT>
       <ATT name="IsRoot">false</ATT>
       <ATT name="Visibility">Public</ATT>
-      <ATT name="Name"><![CDATA[BNPIdService]]></ATT>
+      <ATT name="Name"><![CDATA[BNPDIdService]]></ATT>
       <ATT name="status">1970354901745664</ATT>
     </ATTRIBUTES>
     <DEPENDENCIES>
@@ -53,7 +53,7 @@
                 </DEPENDENCIES>
               </OBJECT>
               <OBJECT>
-                <ID name="droneIdService" mc="Standard.Parameter" uid="3b4fb91f-b223-444a-98d0-f19b0de4afea"/>
+                <ID name="humanReviewService" mc="Standard.Parameter" uid="3b4fb91f-b223-444a-98d0-f19b0de4afea"/>
                 <ATTRIBUTES>
                   <ATT name="ParameterPassing">In</ATT>
                   <ATT name="MultiplicityMin"><![CDATA[1]]></ATT>
@@ -65,12 +65,12 @@
                   <ATT name="IsException">false</ATT>
                   <ATT name="IsStream">false</ATT>
                   <ATT name="Effect">ReadEffect</ATT>
-                  <ATT name="Name"><![CDATA[droneIdService]]></ATT>
+                  <ATT name="Name"><![CDATA[humanReviewService]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <LINK relation="Type">
-                    <ID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
+                    <ID name="HumanReviewService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
                   </LINK>
                 </DEPENDENCIES>
               </OBJECT>
@@ -178,7 +178,7 @@
           </DEPENDENCIES>
         </OBJECT>
         <OBJECT>
-          <ID name="droneIdService" mc="Standard.Attribute" uid="f766737a-c71e-4e68-8ae7-72dffdef94ee"/>
+          <ID name="humanReviewService" mc="Standard.Attribute" uid="f766737a-c71e-4e68-8ae7-72dffdef94ee"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
             <ATT name="Value"></ATT>
@@ -192,12 +192,12 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"><![CDATA[droneIdService]]></ATT>
+            <ATT name="Name"><![CDATA[humanReviewService]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Type">
-              <ID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
+              <ID name="HumanReviewService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
             </LINK>
           </DEPENDENCIES>
         </OBJECT>
@@ -222,7 +222,7 @@
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Target">
-              <ID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
+              <ID name="HumanReviewService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
             </LINK>
             <COMP relation="Opposite">
               <OBJECT>
