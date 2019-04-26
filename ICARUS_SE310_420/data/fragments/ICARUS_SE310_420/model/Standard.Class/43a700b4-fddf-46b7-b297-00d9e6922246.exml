@@ -17,7 +17,7 @@
     <DEPENDENCIES>
       <COMP relation="OwnedOperation">
         <OBJECT>
-          <ID name="BNPIDService" mc="Standard.Operation" uid="8de05d7b-9f83-45df-ba8c-494d55ec5661"/>
+          <ID name="BNPDIDService" mc="Standard.Operation" uid="8de05d7b-9f83-45df-ba8c-494d55ec5661"/>
           <ATTRIBUTES>
             <ATT name="Concurrency">false</ATT>
             <ATT name="Final">false</ATT>
@@ -25,7 +25,7 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">true</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"><![CDATA[BNPIDService]]></ATT>
+            <ATT name="Name"><![CDATA[BNPDIDService]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
@@ -70,7 +70,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <LINK relation="Type">
-                    <ID name="HumanReviewService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
+                    <ID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
                   </LINK>
                 </DEPENDENCIES>
               </OBJECT>
@@ -178,7 +178,7 @@
           </DEPENDENCIES>
         </OBJECT>
         <OBJECT>
-          <ID name="humanReviewService" mc="Standard.Attribute" uid="f766737a-c71e-4e68-8ae7-72dffdef94ee"/>
+          <ID name="droneIdService" mc="Standard.Attribute" uid="f766737a-c71e-4e68-8ae7-72dffdef94ee"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
             <ATT name="Value"></ATT>
@@ -192,12 +192,12 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"><![CDATA[humanReviewService]]></ATT>
+            <ATT name="Name"><![CDATA[droneIdService]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Type">
-              <ID name="HumanReviewService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
+              <ID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
             </LINK>
           </DEPENDENCIES>
         </OBJECT>
@@ -222,7 +222,7 @@
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Target">
-              <ID name="HumanReviewService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
+              <ID name="DroneIdService" mc="Standard.Class" uid="26444fa9-b3a9-4ed6-9d00-0c3adcfae67d"/>
             </LINK>
             <COMP relation="Opposite">
               <OBJECT>
@@ -344,7 +344,7 @@
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="Target">
-              <ID name="ClassificationService" mc="Standard.Class" uid="a4723d66-ff94-4e5e-b310-acc3a50dc4c6"/>
+              <ID name="HumanReviewService" mc="Standard.Class" uid="a4723d66-ff94-4e5e-b310-acc3a50dc4c6"/>
             </LINK>
             <COMP relation="Opposite">
               <OBJECT>

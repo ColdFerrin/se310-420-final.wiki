@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
-<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="ClassificationService" version="4">
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="HumanReviewService" version="4">
   <OBJECT>
-    <ID name="ClassificationService" mc="Standard.Class" uid="a4723d66-ff94-4e5e-b310-acc3a50dc4c6"/>
+    <ID name="HumanReviewService" mc="Standard.Class" uid="a4723d66-ff94-4e5e-b310-acc3a50dc4c6"/>
     <PID name="icarus_se310_420" mc="Standard.Package" uid="c05774be-f1eb-49c3-aa20-933c8a2db8e1"/>
     <ATTRIBUTES>
       <ATT name="IsActive">false</ATT>
@@ -11,7 +11,7 @@
       <ATT name="IsLeaf">false</ATT>
       <ATT name="IsRoot">false</ATT>
       <ATT name="Visibility">Public</ATT>
-      <ATT name="Name"><![CDATA[ClassificationService]]></ATT>
+      <ATT name="Name"><![CDATA[HumanReviewService]]></ATT>
       <ATT name="status">1970354901745664</ATT>
     </ATTRIBUTES>
     <DEPENDENCIES>
